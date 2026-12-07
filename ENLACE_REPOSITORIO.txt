@@ -1,0 +1,15 @@
+Evidencia: GA7-220501096-AA3-EV01
+Proyecto: Gestión de equipos de la clínica
+
+URL del repositorio remoto:
+PEGAR_AQUI_LA_URL_REAL
+
+Comandos sugeridos (ejecutar desde la raíz del proyecto):
+git init
+git add .
+git commit -m "feat: agregar almacenamiento SQLite y módulo de consulta"
+git branch -M main
+git remote add origin URL_DEL_REPOSITORIO
+git push -u origin main
+
+Reemplace el marcador por la URL real y verifique que el repositorio tenga los archivos antes de entregar.
