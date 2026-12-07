@@ -67,7 +67,7 @@ public class ListaEquiposActivity extends AppCompatActivity {
             intent.putExtra("nombre", seleccionado.getNombre());
             intent.putExtra("placa", seleccionado.getPlaca());
             intent.putExtra("serial", seleccionado.getSerial());
-            intent.putExtra("area", seleccionado.getArea());
+            intent.putExtra("argit commit -m \"Primera versión del proyecto Android\"ea", seleccionado.getArea());
             intent.putExtra("estado", seleccionado.getEstado());
 
             startActivity(intent);
